@@ -1,0 +1,33 @@
+# Environment / secrets
+  .env
+  .env.*
+  !.env.example
+
+  # Dependencies
+  node_modules/
+  frontend/node_modules/
+
+  # Build output
+  frontend/dist/
+  frontend/android/build/
+  frontend/android/.gradle/
+  frontend/android/app/build/
+
+  # Python
+  __pycache__/
+  *.pyc
+  *.pyo
+  venv/
+  .venv/
+
+  # Android signing
+  *.keystore
+  *.jks
+
+  # OS
+  .DS_Store
+  Thumbs.db
+
+  # IDE
+  .idea/
+  *.iml
